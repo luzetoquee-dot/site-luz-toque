@@ -434,6 +434,17 @@
         gap:12px;
       }
     }
+
+    .depoimentos,.galeria{padding:90px 6%;text-align:center}
+    .depoimentos{background:var(--cream2)}
+    .depoimentos h2,.galeria h2{font-family:Georgia,serif;font-size:42px;color:var(--green);margin-bottom:14px}
+    .depo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:1150px;margin:44px auto 0;text-align:left}
+    .depo{background:#fffdf8;border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 8px 24px rgba(20,60,41,.07)}
+    .depo .stars{color:#c99a3c;letter-spacing:4px;margin-bottom:14px}
+    .depo p{line-height:1.75;color:#44403a;font-size:16px}
+    .depo span{display:block;margin-top:18px;color:var(--green);font-weight:bold;letter-spacing:1px;text-transform:uppercase;font-size:13px}
+    .galeria-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;max-width:1150px;margin:44px auto 0}
+    .galeria-grid img{height:320px;object-fit:cover;border-radius:18px}
   </style>
 </head>
 
@@ -444,6 +455,8 @@
     <nav class="menu">
       <a href="#sobre">Sobre</a>
       <a href="#sessoes">Sessões</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#fotos">Fotos</a>
       <a href="#agendar">Agendar</a>
     </nav>
   </header>
@@ -550,6 +563,21 @@
           instituição credenciada pela ABRATH/CJAH-BR.
         </p>
       </div>
+    </section>
+
+
+    <section id="depoimentos" class="depoimentos">
+      <p class="section-label">Quem já viveu</p>
+      <h2>Depoimentos</h2>
+      <p>Feedbacks reais de quem já passou pela Luz e Toque</p>
+      <div class="depo-grid"><article class="depo"><div class="stars">★★★★★</div><p>“Estou muito, muito bem, tanto com meu físico quanto com minha energia após o Reiki. A gente flutua e relaxa muito. Amei de verdade! O relaxamento não é somente físico, mas também mental. Gratidão imensa 🙏✨”</p><span>Cliente Luz e Toque</span></article><article class="depo"><div class="stars">★★★★★</div><p>“Foi muito bom! Que delícia, a gente entra em um paraíso, surreal mesmo! Estou me sentindo renovada, leve e com uma energia incrível! Suas mãos são de anjos, você foi feito pra isso.”</p><span>Cliente Luz e Toque</span></article><article class="depo"><div class="stars">★★★★★</div><p>“Gostaria de agradecer pelo excelente atendimento. Maravilhosa a massagem, foi magnífico — ficaria facilmente umas 2 horas recebendo todo esse carinho e atenção. Uma massagem de outro mundo, foi top. Tudo perfeito.”</p><span>Cliente Luz e Toque</span></article><article class="depo"><div class="stars">★★★★★</div><p>“Gratidão pelo atendimento excepcional, um alinhamento físico, mental e energético fantástico. Massagem maravilhosa, renovação imediata ✨ Quero novamente com certeza. Sucesso na jornada!”</p><span>Cliente Luz e Toque</span></article><article class="depo"><div class="stars">★★★★★</div><p>“Seu trabalho é impecável, estou extremamente aliviada e com uma paz tremenda. Muita gratidão. Que Deus abençoe grandemente seu caminho, realmente é incrível.”</p><span>Cliente Luz e Toque</span></article></div>
+    </section>
+
+    <section id="fotos" class="galeria">
+      <p class="section-label">Nosso espaço</p>
+      <h2>Fotos</h2>
+      <p>Um ambiente acolhedor, pensado para o seu relaxamento</p>
+      <div class="galeria-grid"><img src="fotos/cristais.jpg" alt="Cristais dos chakras durante a sessão" loading="lazy"><img src="fotos/ambiente.jpg" alt="Ambiente acolhedor de atendimento" loading="lazy"><img src="fotos/manta-chakras.jpg" alt="Cliente relaxando com manta dos chakras" loading="lazy"><img src="fotos/cromoterapia.jpg" alt="Cristais com cromoterapia" loading="lazy"><img src="fotos/cristais-tapecaria.jpg" alt="Equilíbrio dos chakras" loading="lazy"><img src="fotos/wallison.jpg" alt="Wallison Castro, massoterapeuta" loading="lazy"></div>
     </section>
 
     <section id="agendar" class="offer">
